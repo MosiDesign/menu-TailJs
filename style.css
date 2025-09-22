@@ -3,3 +3,11 @@
 .hiddenshow {
     transform:translateX(-100%);
 }
+
+.list-transision {
+  transition: all 0.3s linear;
+}
+
+.list-transision:hover {
+  padding-left: 50px;
+}

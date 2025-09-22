@@ -3,7 +3,7 @@ let icX = document.getElementById("icX")
 let side = document.getElementById("side")
 
 icMenu.addEventListener("click",() => {
-    side.classList.remove("hiddenshow");
+    side.classList.toggle("hiddenshow");
 });
 
 icX.addEventListener("click", () => {
