@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.hiddenshow {
+    transform:translateX(-100%);
+}
